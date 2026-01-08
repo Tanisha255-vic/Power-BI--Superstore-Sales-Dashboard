@@ -31,6 +31,7 @@ The Superstore Sales Dashboard is designed to analyze and visualize sales perfor
 
 https://github.com/user-attachments/assets/4be7b7ca-7a0f-4560-a6a8-fbb62eef23c6
 <img width="1313" height="749" alt="image" src="https://github.com/user-attachments/assets/a27b7d57-9b1c-4e72-9daf-5c15f1bf9c3d" />
+<img width="692" height="389" alt="image" src="https://github.com/user-attachments/assets/dbe69564-1b8e-40f3-96c1-3da5a6b07cf1" />
 <img width="669" height="371" alt="image" src="https://github.com/user-attachments/assets/212eaadf-b597-4be0-8346-103ebc711b0d" />
 <img width="650" height="361" alt="image" src="https://github.com/user-attachments/assets/aefebe05-1e17-48ed-934c-0da83b01fe98" />
 
