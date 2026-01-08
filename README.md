@@ -27,12 +27,9 @@ The Superstore Sales Dashboard is designed to analyze and visualize sales perfor
 ## Key Insights
 - Certain categories/sub-categories contribute the majority of revenue.
 - Seasonal trends reveal peak sales months.
-- Customer segmentation can guide targeted marketing campaigns.
+- Customer segmentati
 
-## Tools Used
-- Power BI
-
-https://github.com/user-attachments/assets/8a31aa2f-2c81-4a87-8cd0-3a7e6962dd51
+https://github.com/user-attachments/assets/4be7b7ca-7a0f-4560-a6a8-fbb62eef23c6
 <img width="1313" height="749" alt="image" src="https://github.com/user-attachments/assets/a27b7d57-9b1c-4e72-9daf-5c15f1bf9c3d" />
 <img width="669" height="371" alt="image" src="https://github.com/user-attachments/assets/212eaadf-b597-4be0-8346-103ebc711b0d" />
 <img width="650" height="361" alt="image" src="https://github.com/user-attachments/assets/aefebe05-1e17-48ed-934c-0da83b01fe98" />
